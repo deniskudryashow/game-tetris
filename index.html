@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tetris</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-area">
+            <canvas id="tetris" width="240" height="400"></canvas>
+            <div class="score-board">
+                <h1>TETRIS</h1>
+                <div class="score-box">
+                    <p>SCORE</p>
+                    <div id="score">0</div>
+                </div>
+                <div class="level-box">
+                    <p>LEVEL</p>
+                    <div id="level">1</div>
+                </div>
+                 <div class="controls-info">
+                    <p>Controls:</p>
+                    <ul>
+                        <li><span>←</span> Left</li>
+                        <li><span>→</span> Right</li>
+                        <li><span>↓</span> Down</li>
+                        <li><span>↑</span> Rotate</li>
+                    </ul>
+                </div>
+                <button id="start-btn">Start Game</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
